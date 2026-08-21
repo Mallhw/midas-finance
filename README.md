@@ -4,6 +4,19 @@ A self-hosted, Monarch-Money-style personal finance dashboard: net worth headlin
 
 **Local-only by design.** The server binds `127.0.0.1`, data lives in a SQLite file on your machine, bank credentials never touch the app (read-only SimpleFIN token in the macOS Keychain), and nothing is sent to any cloud. Built for macOS; the web app itself is plain Node + SQLite.
 
+![Dashboard](docs/dashboard.png)
+
+<details>
+<summary>More screenshots — Charts, Investments, College</summary>
+
+![Charts](docs/charts.png)
+![Investments](docs/investments.png)
+![College](docs/college.png)
+
+</details>
+
+*All screenshots show fabricated demo data.*
+
 ## Requirements
 
 - Node ≥ 22.5 (uses the built-in `node:sqlite` — no native build steps)
