@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template: launchd does not expand variables, so render the absolute path
+     first (from the repo root):
+       sed "s|__MIDAS_DIR__|$PWD|g" \
+         launchd/com.midas.backup.plist > ~/Library/LaunchAgents/com.midas.backup.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.midas.backup</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>__MIDAS_DIR__/scripts/backup.sh</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>__MIDAS_DIR__</string>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>7</integer></dict>
+  </array>
+  <key>Umask</key>
+  <integer>63</integer><!-- decimal 63 = octal 077: job-created files are owner-only -->
+  <key>StandardOutPath</key>
+  <string>__MIDAS_DIR__/data/backup.log</string>
+  <key>StandardErrorPath</key>
+  <string>__MIDAS_DIR__/data/backup.log</string>
+</dict>
+</plist>

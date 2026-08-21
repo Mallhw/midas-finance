@@ -1,0 +1,10 @@
+{
+  "_comment": "ILLUSTRATIVE FAKE DATA — every position and figure below is made up. Copy to data/investments.json and replace with your real positions. costBasisCents in integer cents from your brokerage; since = purchase date (YYYY-MM-DD), used to reconstruct pre-tracking earnings from market history. contributions = cash moved into investment accounts after tracking began, so deposits never read as market gains.",
+  "holdings": [
+    { "symbol": "VTI", "name": "Total US Market ETF", "qty": 10, "costBasisCents": 295000, "account": "Brokerage", "since": "2025-01-15" },
+    { "symbol": "VXUS", "name": "Total International ETF", "qty": 20, "costBasisCents": 130000, "account": "Brokerage", "since": "2025-06-01" }
+  ],
+  "contributions": [
+    { "date": "2026-01-05", "cents": 100000 }
+  ]
+}

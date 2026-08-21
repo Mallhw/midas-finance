@@ -1,0 +1,19 @@
+{
+  "name": "midas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Self-hosted, local-only personal finance dashboard: balances, transactions, cash flow, and net worth across all your accounts",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "dev": "node src/server.js",
+    "migrate": "node db/migrate.js",
+    "import": "node src/sync/importCsv.js",
+    "sync": "node src/sync/run.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.0",
+    "hono": "^4.7.0"
+  }
+}

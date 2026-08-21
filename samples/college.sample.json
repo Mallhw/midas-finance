@@ -1,0 +1,26 @@
+{
+  "_comment": "ILLUSTRATIVE FAKE DATA — every figure below is made up. Copy to data/college.json and replace with your own aid letter's figures. All money in integer cents. school/year are display labels; billed/aid/outsideScholarships are [label, cents] pairs; quarters (or semesters) are the letter's per-term billing estimate. totalQuarters spreads your college fund evenly across your expected terms (e.g. 8 for a 4-year semester school, 12 for quarters).",
+  "school": "Example University",
+  "year": "2026–27",
+  "billed": [
+    ["Tuition", 6000000],
+    ["Housing and food", 2000000],
+    ["Student fees", 200000]
+  ],
+  "aid": [
+    ["University Scholarship", 4000000],
+    ["Federal and state grants", 1000000]
+  ],
+  "quarters": [
+    ["Fall", 1100000],
+    ["Winter", 1100000],
+    ["Spring", 1000000]
+  ],
+  "netBilledCents": 3200000,
+  "totalQuarters": 12,
+  "studentResponsibilityCents": 350000,
+  "familySupportCents": 1200000,
+  "outsideScholarships": [
+    ["Outside Scholarship", 800000]
+  ]
+}
